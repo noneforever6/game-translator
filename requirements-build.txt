@@ -1,0 +1,4 @@
+pyinstaller==6.1.0
+pyinstaller-hooks-contrib==2023.10
+wheel==0.42.0
+setuptools>=68.0.0
